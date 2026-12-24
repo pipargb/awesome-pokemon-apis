@@ -21,6 +21,7 @@ This is an unofficial community list. Pokémon and all respective names are trad
 
 - **Video game data:** start with [PokéAPI](https://pokeapi.co/). It covers Pokémon, moves, abilities, items, locations, evolutions, and more, but it does not provide trading card data.
 - **Trading card data:** start with [TCGdex](https://tcgdex.dev/). It provides multilingual REST and GraphQL APIs, card images, sets, series, and SDKs.
+- **Brazilian market prices and marketplace integration:** use the [Jornada Games API](https://docs.jornadagames.com/pages/start/welcome) for its Pokémon TCG catalog, BRL market prices, seller listings, and sale webhooks. An API key is required; a free plan is available.
 - **Legacy trading card integrations:** the [Pokémon TCG API](https://pokemontcg.io/) is deprecated. New registrations are closed, and existing API keys are scheduled to stop working on March 1, 2027.
 - **Offline or self-hosted data:** use one of the [datasets](#datasets-and-assets) below instead of depending on a hosted API.
 - **Battle simulation:** use [Pokémon Showdown](https://github.com/smogon/pokemon-showdown) for a complete simulator or [`pkmn/engine`](https://github.com/pkmn/engine) for a minimal performance-focused engine.
@@ -28,6 +29,7 @@ This is an unofficial community list. Pokémon and all respective names are trad
 ## APIs
 
 - [GraphQL Pokémon](https://github.com/lucasbento/graphql-pokemon) - GraphQL API for Pokémon information. Last updated in 2022, so verify the hosted endpoint before depending on it.
+- [Jornada Games API](https://docs.jornadagames.com/pages/start/welcome) - Brazilian TCG marketplace API for the Pokémon catalog, BRL market prices, seller listings, and signed sale webhooks. API key required; free plan available.
 - [PokéAPI](https://pokeapi.co/) - REST API for Pokémon video game data, including Pokémon, moves, abilities, items, locations, and evolutions. Source code: [PokeAPI/pokeapi](https://github.com/PokeAPI/pokeapi).
 - [Pokémon TCG API](https://pokemontcg.io/) - REST API for Pokémon trading cards and sets. Deprecated: new registrations are closed and existing keys are scheduled to stop working on March 1, 2027.
 - [TCGdex](https://tcgdex.dev/) - Multilingual Pokémon TCG API with REST and GraphQL access to cards, sets, and series. Example endpoint: [`https://api.tcgdex.net/v2/en/sets`](https://api.tcgdex.net/v2/en/sets).
