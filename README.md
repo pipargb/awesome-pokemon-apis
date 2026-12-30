@@ -54,12 +54,12 @@ This is an unofficial community list. Pokémon and all respective names are trad
 - [aiopokeapi](https://github.com/beastmatser/aiopokeapi) - Asynchronous Python wrapper for PokéAPI with caching.
 - [PokéAPI Go](https://github.com/mtslzr/pokeapi-go) - Go wrapper for PokéAPI v2 with automatic caching. Last updated in 2024.
 - [PokéAPI JS Wrapper](https://github.com/PokeAPI/pokeapi-js-wrapper) - Official browser wrapper for PokéAPI with asynchronous requests and built-in caching for data and images.
+- [PokeApiNet](https://github.com/jtwotimes/PokeApiNet) - .NET client for PokéAPI with caching, published on NuGet.
 - [Pokébase](https://github.com/PokeAPI/pokebase) - Python 3 wrapper for PokéAPI v2.
 - [Pokédex Promise v2](https://github.com/PokeAPI/pokedex-promise-v2) - Promise-based Node.js and TypeScript wrapper for PokéAPI v2.
-- [PokeApiNet](https://github.com/jtwotimes/PokeApiNet) - .NET client for PokéAPI with caching, published on NuGet.
 - [PokeKotlin](https://github.com/PokeAPI/pokekotlin) - Official Kotlin Multiplatform PokéAPI client for JVM, Android, JS, Wasm, and Native, also usable from Java.
-- [Pokenode-ts](https://github.com/Gabb-c/pokenode-ts) - Typed TypeScript PokéAPI client with zero runtime dependencies, caching, type-chart effectiveness, and sprite URL helpers.
 - [PokemonAPI for Swift](https://github.com/kinkofer/PokemonAPI) - Native Swift PokéAPI wrapper with no third-party dependencies, available through Swift Package Manager and CocoaPods.
+- [Pokenode-ts](https://github.com/Gabb-c/pokenode-ts) - Typed TypeScript PokéAPI client with zero runtime dependencies, caching, type-chart effectiveness, and sprite URL helpers.
 - [Rustemon](https://github.com/mlemesle/rustemon) - Rust wrapper covering the full PokéAPI REST v2, with asynchronous endpoints and configurable caching.
 
 ### TCG clients
@@ -91,16 +91,16 @@ This is an unofficial community list. Pokémon and all respective names are trad
 ## Datasets and assets
 
 - [Cardmarket Price Guide and Product Catalogue](https://news.cardmarket.com/en/Magic/were-making-the-price-guide-and-product-catalogue-available-for-download) - Official daily JSON downloads for Cardmarket prices and product catalogues, including Pokémon as game 6. No API key required.
-- [PokéAPI Data](https://github.com/PokeAPI/api-data) - Static JSON snapshot of PokéAPI data with a JSON Schema, for offline or self-hosted use.
 - [PokéAPI Cries](https://github.com/PokeAPI/cries) - Pokémon cry sound files used by PokéAPI. No clear license stated.
+- [PokéAPI Data](https://github.com/PokeAPI/api-data) - Static JSON snapshot of PokéAPI data with a JSON Schema, for offline or self-hosted use.
 - [PokéAPI Sprites](https://github.com/PokeAPI/sprites) - Repository of Pokémon sprites used by PokéAPI.
-- [PokéSprite](https://github.com/msikma/pokesprite) - Box and inventory sprites from the core series games, with JSON metadata and a spritesheet for programmatic use.
 - [Pokémon Data](https://github.com/kotofurumiya/pokemon_data) - JSON dataset containing data for all Pokémon, primarily documented in Japanese. Last updated in 2023.
 - [Pokémon GO Assets](https://github.com/PokeMiners/pogo_assets) - Mined Pokémon GO assets, including sprites, sound files, translations, and 3D assets. No license stated.
 - [Pokémon JSON](https://github.com/fanzeyi/pokemon.json) - JSON dataset of Pokémon data. Archived in 2020; useful as a historical or educational dataset, not as a current source.
 - [Pokémon TCG Data](https://github.com/PokemonTCG/pokemon-tcg-data) - JSON data behind the Pokémon TCG API, organized by set.
 - [Pokémon TCG Pocket Cards](https://github.com/PocketDecks/pokemon-tcg-pocket-cards) - Versioned Pokémon TCG Pocket card data as JSON and npm packages for collection trackers, deck builders, and simulators.
 - [Pokémon TCG Pocket Database](https://github.com/flibustier/pokemon-tcg-pocket-database) - Pokémon TCG Pocket cards, sets, rarities, and pull rates as JSON, usable through npm, raw GitHub URLs, or a CDN.
+- [PokéSprite](https://github.com/msikma/pokesprite) - Box and inventory sprites from the core series games, with JSON metadata and a spritesheet for programmatic use.
 - [TCGdex Cards Database](https://github.com/tcgdex/cards-database) - Multilingual Pokémon TCG card database behind the TCGdex API.
 - [veekun Pokédex](https://github.com/veekun/pokedex) - Comprehensive Pokémon database and Python library that historically underpinned much community game data. Last updated in 2022.
 
